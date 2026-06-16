@@ -1,0 +1,291 @@
+===========================================
+ AssetTrack - Asset Valuation Index Engine
+ (Demo data has been pre-loaded)
+===========================================
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Enter account ID (e.g., ACC001):   Account: ACC001 (Riya Mehta)
+  Cash Balance     : 354950
+  Total Capital    : 500000
+  Transaction Count: 1
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Account ID: Ticker: Type (BUY/SELL): Quantity: Price per unit:   Transaction recorded.
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Account ID: Ticker: Dividend amount:   Dividend distributed.
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Enter account ID (e.g., ACC001):   Account: ACC001 (Riya Mehta)
+  Cash Balance     : 359950
+  Total Capital    : 505000
+  Transaction Count: 1
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice:   Rolled back dividend of 5000 for account ACC001 (ticker INFY)
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Enter account ID (e.g., ACC001):   Account: ACC001 (Riya Mehta)
+  Cash Balance     : 354950
+  Total Capital    : 500000
+  Transaction Count: 1
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Request ID: Account ID: Ticker: Amount:   Request queued.
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice:   Processing 1 allocation request(s) in FIFO order...
+  [Done] REQ1 - allocated 20000 to TCS for ACC003
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: 
+  Rank  AccountID   Client          TotalCapital
+  ----  ----------  ---------------  ------------
+     1      ACC002       Karan Shah  750000.00
+     2      ACC001       Riya Mehta  500000.00
+     3      ACC003        Aditi Rao  300000.00
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Enter ticker (e.g., INFY):   Ticker   : INFY
+  Company  : Infosys Ltd.
+  Price    : 1450.50
+  Sector   : Technology
+  Shares O/S: 4200000000.00
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Enter ticker (e.g., INFY):   Ticker   : RELIANCE
+  Company  : Reliance Industries
+  Price    : 2890.75
+  Sector   : Energy
+  Shares O/S: 6700000000.00
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: 
+  Institutional Swap Network:
+  SBI -> [HDFC, risk=4.00] [AXIS, risk=1.00]
+  AXIS -> [ICICI, risk=1.50] [SBI, risk=1.00] [KOTAK, risk=3.00]
+  ICICI -> [HDFC, risk=2.00] [AXIS, risk=1.50] [KOTAK, risk=0.50]
+  KOTAK -> [AXIS, risk=3.00] [ICICI, risk=0.50]
+  HDFC -> [ICICI, risk=2.00] [SBI, risk=4.00]
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Source institution: Destination institution:   Lowest risk score: 2.50
+  Path: HDFC -> ICICI -> KOTAK
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Source institution: Destination institution:   Lowest risk score: 4.00
+  Path: HDFC -> SBI
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: New capital to allocate (for ACC001):   Suggested allocation: HDFCBANK (HDFC Bank Ltd., sector: Banking)
+
+========== AssetTrack Menu ==========
+ 1. View account (Asset Balance)
+ 2. Record a transaction
+ 3. Distribute dividend
+ 4. Rollback last dividend
+ 5. Submit capital allocation request
+ 6. Process allocation queue
+ 7. Look up asset by ticker
+ 8. Show accounts sorted by total capital
+ 9. Show swap network
+10. Find lowest-risk settlement path
+11. Suggest diversification allocation
+ 0. Exit
+======================================
+Choice: Exiting AssetTrack. Goodbye!
